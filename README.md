@@ -6,11 +6,10 @@ Aplicativo Android desenvolvido para a disciplina **Desenvolvimento para Disposi
 
 ## Capturas de tela
 
-> Prints gerados automaticamente pelo job `prints` do GitHub Actions, que executa o app real num emulador Android (pasta `docs/`).
 
 | Lista de itens | Novo item | Tela "Sobre" |
 |---|---|---|
-| ![Lista](docs/lista.png) | ![Formulário](docs/formulario.png) | ![Sobre](docs/sobre.png) |
+| ![Lista](docs/lista.png.jpg) | ![Formulário](docs/formulario.png) | ![Sobre](docs/sobre.png.jpg) |
 
 ## Download do APK
 
