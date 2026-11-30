@@ -7,9 +7,9 @@ Aplicativo Android desenvolvido para a disciplina **Desenvolvimento para Disposi
 ## Capturas de tela
 
 
-| Lista de itens | Novo item | Tela "Sobre" |
+| Lista de itens | | Tela "Sobre" |
 |---|---|---|
-| ![Lista](docs/lista.png.jpg) | ![Formulário](docs/formulario.png) | ![Sobre](docs/sobre.png.jpg) |
+| ![Lista](docs/lista.png.jpg) | | ![Sobre](docs/sobre.png.jpg) |
 
 ## Download do APK
 
